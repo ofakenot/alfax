@@ -3,6 +3,23 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta http-equiv="Pragma" content="no-cache">
+<meta http-equiv="Expires" content="0">
+<script>
+/* auto-update: if a newer version is online, reload it (bypasses old cache on iOS) */
+const BUILD='1796404737';
+(function(){
+  if(location.protocol.indexOf('http')!==0) return;
+  try{
+    fetch(location.pathname+'?nocache='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.text():'').then(t=>{
+      const m=t.match(/const BUILD='(\d+)'/); if(!m||m[1]===BUILD) return;
+      const k='alfax-reload-'+m[1]; if(sessionStorage.getItem(k)) return; sessionStorage.setItem(k,'1');
+      location.replace(location.pathname+'?v='+m[1]+location.hash);
+    }).catch(()=>{});
+  }catch(e){}
+})();
+</script>
 <meta name="theme-color" content="#ffffff">
 <title>Cadastro Simulado Fitness Run Alfa X</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
